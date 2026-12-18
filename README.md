@@ -1,2 +1,2 @@
-# projekt-1
-Ett testprojekt
+# Voltlabbet
+En plattform där jag kan lära mig om el och automation
